@@ -1,0 +1,25 @@
+# ---
+# schema: .sigmaos-component JSON schema
+# ---
+
+[component]
+name = "sigmaos-wails"
+kind = "service"
+version = "0.1.0"
+format = "cargo"
+id = "sigmaos-wails"
+license = "GPL-3.0-or-later"
+description = "Desktop application bridge: JSON-RPC-style message envelopes, call registry, and event dispatch between native backend and webview frontend for SigmaOS"
+
+[component.metadata]
+category = "desktop-bridge"
+branch = "main"
+docs = "github-wiki"
+
+[contract]
+provides = ["desktop-apps", "webview-bridge"]
+depends_on = []
+
+[maturity]
+status = "Beta"
+test_evidence = "unit tests in src/lib.rs"

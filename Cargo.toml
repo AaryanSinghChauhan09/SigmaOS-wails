@@ -1,0 +1,15 @@
+[package]
+name = "sigmaos_wails"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Desktop application bridge: JSON-RPC-style message envelopes, call registry, and event dispatch between native backend and webview frontend for SigmaOS"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-wails"
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "1"
