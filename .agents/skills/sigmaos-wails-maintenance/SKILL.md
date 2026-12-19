@@ -1,6 +1,6 @@
 ---
 name: sigmaos-wails-maintenance
-description: Maintain SigmaOS-wails (desktop-bridge): Desktop application bridge: JSON-RPC-style message envelopes, call registry, and event dispatch between native backend and webview frontend for SigmaOS
+description: "Maintain SigmaOS-wails (desktop-bridge): Desktop application bridge: JSON-RPC-style message envelopes, call registry, and event dispatch between native backend and webview frontend for SigmaOS"
 ---
 
 # SigmaOS-wails Maintenance & Parity Skill
