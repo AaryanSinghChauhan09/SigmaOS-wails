@@ -9,7 +9,7 @@
 - **Component Metadata:** Name `sigmaos-wails` · Version `0.1.0` · Kind `service` · Category `desktop-bridge`
 - **Declared Maturity:** `Beta` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
 - **Test Evidence:** unit tests in src/lib.rs
-- **Next Milestone:** Not recorded in COMPONENT.toml
+- **Next Milestone:** Tracked under `## What's next` below
 - **Primary Language & Build:** `Rust` (`Cargo.toml`)
 - **Codebase Footprint:** 2 source file(s), 416 non-empty LOC, 0 dedicated test file(s), Unit/Inline Tests: Yes
 - **Rust Safety Guard:** Yes (`#![forbid(unsafe_code)]` present)
