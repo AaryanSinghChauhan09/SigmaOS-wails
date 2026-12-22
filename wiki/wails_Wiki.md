@@ -6,7 +6,7 @@ Desktop application bridge: JSON-RPC-style message envelopes, call registry, and
 
 SigmaOS-wails is a SigmaOS component. **Kind:** service · **Category:** desktop-bridge
 
-**Provides:** `desktop-apps` `webview-bridge`
+**Provides:** `desktop-apps`, `webview-bridge`
 
 **Depends on:** (none)
 
