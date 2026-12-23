@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-wails"
+name = "SigmaOS-wails"
 kind = "service"
 version = "0.1.0"
 format = "cargo"
