@@ -4,7 +4,7 @@
 - **Kind:** service
 - **Language:** Rust · **Maturity:** Beta
 - **Implementation:** Rust crate — 1 source file(s), ~378 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `desktop-apps`, `webview-bridge`
 
 ## Test evidence
